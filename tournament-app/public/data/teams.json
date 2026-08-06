@@ -1,0 +1,176 @@
+[
+  {
+    "id": 0,
+    "anggota": [
+      {
+        "nama": "RIZKY MAHENDRA PUTRA",
+        "rumah": "D3/16"
+      },
+      {
+        "nama": "RAKSA",
+        "rumah": "D3/51"
+      },
+      {
+        "nama": "KHALIF",
+        "rumah": "E3/70"
+      },
+      {
+        "nama": "YUSUF FAHMI AMMAR",
+        "rumah": "E3/28"
+      },
+      {
+        "nama": "EMBUN (CEWE)",
+        "rumah": "D1/19"
+      },
+      {
+        "nama": "SEAN FIDELIS",
+        "rumah": "E6/77"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "anggota": [
+      {
+        "nama": "DIMAS SATRIO NUGROHO",
+        "rumah": "E6/89"
+      },
+      {
+        "nama": "AFIF MAKARIM H",
+        "rumah": "D9/17"
+      },
+      {
+        "nama": "ELVAN PRATAMA",
+        "rumah": "D3/06"
+      },
+      {
+        "nama": "MUHAMMAD KAMAYEL R",
+        "rumah": "D2/27"
+      },
+      {
+        "nama": "LENTERA (CEWE)",
+        "rumah": "D1/19"
+      },
+      {
+        "nama": "KAEL AYDAN",
+        "rumah": "D2/51"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "anggota": [
+      {
+        "nama": "ARVEEND PRAMADITYA",
+        "rumah": "E5/07"
+      },
+      {
+        "nama": "ARSEN",
+        "rumah": "D5/08"
+      },
+      {
+        "nama": "NARRENDRA SENJA",
+        "rumah": "D6/29"
+      },
+      {
+        "nama": "AZKA",
+        "rumah": "E11/20"
+      },
+      {
+        "nama": "SILVI (CEWE)",
+        "rumah": "E5/49"
+      },
+      {
+        "nama": "UWAYS",
+        "rumah": "D3/38"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "anggota": [
+      {
+        "nama": "SULTAN",
+        "rumah": "E6/80"
+      },
+      {
+        "nama": "CLARETTA (CEWE)",
+        "rumah": "E5/49"
+      },
+      {
+        "nama": "ARSHAKA",
+        "rumah": "E2/22"
+      },
+      {
+        "nama": "ALDAN ATTHARIZ DIMITRI",
+        "rumah": "D7/16"
+      },
+      {
+        "nama": "ABIZAR HARDYNATA M",
+        "rumah": "E5/82"
+      },
+      {
+        "nama": "FAQIHZA ABYAN GHILZAH",
+        "rumah": "E6/02"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "anggota": [
+      {
+        "nama": "SHAUMAN",
+        "rumah": "D5/20"
+      },
+      {
+        "nama": "ALIF AJIBOLA",
+        "rumah": "E2/29"
+      },
+      {
+        "nama": "AZZAM",
+        "rumah": "E11/20"
+      },
+      {
+        "nama": "FATIH AMRU",
+        "rumah": "E3/8"
+      },
+      {
+        "nama": "MUHAMMAD AMMAR H",
+        "rumah": "D9/17"
+      },
+      {
+        "nama": "EL SYAFI",
+        "rumah": "D5/20"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "anggota": [
+      {
+        "nama": "SABIQ EL FATHIN",
+        "rumah": "E5/12"
+      },
+      {
+        "nama": "GAVIN",
+        "rumah": "D7/17"
+      },
+      {
+        "nama": "SHAQUEILLE",
+        "rumah": "D5/20"
+      },
+      {
+        "nama": "AKSARA BILAL",
+        "rumah": "D8/20"
+      },
+      {
+        "nama": "JOSHUA FEBIAN HAKIM",
+        "rumah": "E3/66"
+      },
+      {
+        "nama": "KELA (CEWE)",
+        "rumah": "D5/8"
+      }
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undian & Bagan Kompetisi Tim — Ekspedisi 36</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="role-pill" id="rolePill">
+      <span class="dot"></span>
+      <span id="roleText">Memuat...</span>
+      <span class="live-dot" id="liveDot" title="Update otomatis aktif"></span>
+    </div>
+    <div class="topbar-actions">
+      <button class="btn-small" id="loginBtn">Masuk sebagai Admin</button>
+      <button class="btn-small" id="logoutBtn" style="display:none;">Keluar</button>
+    </div>
+  </div>
+
+  <header class="page-head">
+    <div class="eyebrow">Ekspedisi 36 Peserta</div>
+    <h1>Undian &amp; Bagan <span>Kompetisi</span></h1>
+    <p class="sub">Setiap tim mendapat nama hewan secara acak, lalu bertanding di fase grup, semifinal, hingga final.</p>
+  </header>
+
+  <div class="status-banner" id="statusBanner"></div>
+
+  <div class="stage">
+    <div class="stage-label" id="stageLabel">Memuat data...</div>
+    <div class="participant-card" id="participantCard">
+      <div class="participant-placeholder">Memuat...</div>
+    </div>
+    <div class="result-zone">
+      <div class="team-badge" id="teamBadge">
+        <div class="emoji" id="badgeEmoji">🐯</div>
+        <div class="name" id="badgeName">HARIMAU</div>
+        <div class="tag" id="badgeTag">Tim 1</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls" id="adminDrawControls" style="display:none;">
+    <button class="btn" id="shuffleBtn">🎲 Kocok Nama Tim</button>
+    <button class="btn" id="resetBtn">Ulangi dari Awal</button>
+  </div>
+  <p class="viewer-note" id="viewerNote" style="display:none;">Mode lihat saja — masuk sebagai admin untuk mengocok nama dan mengisi skor.</p>
+
+  <div class="progress-track">
+    <div class="progress-text" id="progressText">Memuat...</div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+
+  <div class="board-heading">Papan Tim</div>
+  <div class="board" id="board"></div>
+
+  <div class="generate-zone" id="generateZone">
+    <p>Semua tim sudah punya nama. Buat bagan kompetisi dengan 2 grup?</p>
+    <button class="btn" id="generateBtn">🏆 Buat Bagan Kompetisi</button>
+  </div>
+
+  <section class="bracket-section" id="bracketSection">
+    <div class="bracket-header">
+      <div class="eyebrow">Fase Grup</div>
+      <h2>Bagan Kompetisi</h2>
+    </div>
+
+    <div class="groups-grid" id="groupsGrid"></div>
+
+    <div class="semi-heading">
+      <div class="eyebrow">Babak Berikutnya</div>
+      <h3>Semifinal</h3>
+    </div>
+    <div class="semi-grid" id="semiGrid"></div>
+
+    <div class="semi-heading">
+      <div class="eyebrow">Puncak Turnamen</div>
+      <h3>Final</h3>
+    </div>
+    <div class="final-wrap" id="finalWrap"></div>
+  </section>
+
+  <footer>Pembagian Tim · 36 Peserta · 6 Tim</footer>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="modal-backdrop" id="loginModal">
+  <div class="modal-box">
+    <h3>Masuk Admin</h3>
+    <p class="hint">Masukkan password panitia untuk mengelola undian dan skor.</p>
+    <input type="password" id="passwordInput" placeholder="Password admin" autocomplete="current-password">
+    <div class="modal-error" id="loginError"></div>
+    <div class="modal-actions">
+      <button class="btn-small" id="cancelLoginBtn">Batal</button>
+      <button class="btn-small" id="submitLoginBtn" style="background:var(--moss-dark); color:var(--gold); border-color:var(--moss-dark);">Masuk</button>
+    </div>
+  </div>
+</div>
+
+<!-- CHAMPION OVERLAY -->
+<div class="champion-overlay" id="championOverlay">
+  <div class="champion-eyebrow">Juara Turnamen</div>
+  <div class="champion-emoji" id="championEmoji">🏆</div>
+  <div class="champion-word">CHAMPIONS</div>
+  <div class="champion-name" id="championName">—</div>
+  <div class="champion-sub">Selamat kepada seluruh anggota tim!</div>
+  <button class="btn-small champion-close" id="championCloseBtn" style="color:var(--paper); border-color:rgba(233,226,208,0.4);">Tutup</button>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "undian-turnamen-tim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Undian nama tim & bagan kompetisi (grup, semifinal, final) untuk 36 peserta — Cloudflare Pages + Functions + D1",
+  "scripts": {
+    "dev": "wrangler pages dev public --binding ADMIN_PASSWORD=ganti-password-dev --binding SESSION_SECRET=ganti-secret-dev",
+    "migrate:local": "wrangler d1 migrations apply DB --local",
+    "migrate:remote": "wrangler d1 migrations apply DB --remote",
+    "deploy": "wrangler pages deploy public"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
